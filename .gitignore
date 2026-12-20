@@ -1,3 +1,7 @@
-target/
 .idea/
 *.iml
+/target/
+/out/
+/hw_notes/diary.txt
+/app.log
+/filtered/errors.log
